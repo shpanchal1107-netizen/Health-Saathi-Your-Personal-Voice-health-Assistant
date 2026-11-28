@@ -1,0 +1,10 @@
+{
+  "name": "HealthSaathi",
+  "description": "Your Personal Voice Healthcare Assistant in Gujarati, Hindi, and English for medicine reminders, prescription guidance, health information, doctor appointments, and emergency support.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
